@@ -6,7 +6,7 @@
 
 ## What this project is
 
-The **Claude Code plugin marketplace** for everything Thomas publishes. Installing this marketplace once gives a user access to every plugin in the catalog (currently just `wrap-up`, archived 2026-11-29 and kept listed so existing installs do not break; more land here over time). The marketplace `name` field is `thomas-schenkelberg`, so the install command reads `/plugin install <plugin>@thomas-schenkelberg`.
+The **Claude Code plugin marketplace** for everything Thomas publishes. Installing this marketplace once gives a user access to every plugin in the catalog (currently empty: `wrap-up` was retired and delisted on 2026-11-29; more land here over time). The marketplace `name` field is `thomas-schenkelberg`, so the install command reads `/plugin install <plugin>@thomas-schenkelberg`.
 
 This repo is a manifest, not code. There is no runtime, no build step, no tests beyond a `jq` parse of the JSON.
 
@@ -20,7 +20,7 @@ AGENTS.md  _tracker.md             this file + its tracker
 .gitignore
 ```
 
-The plugins themselves live in separate GitHub repos (e.g. `thomas-schenkelberg/claude-code-wrap-up-plugin`). Each plugin entry in `marketplace.json` references its repo via a `url`-typed source with `ref: "main"` (no SHA pin, so users get the latest commit automatically).
+The plugins themselves live in separate GitHub repos (the first one, `claude-code-wrap-up-plugin`, was retired 2026-11-29). Each plugin entry in `marketplace.json` references its repo via a `url`-typed source with `ref: "main"` (no SHA pin, so users get the latest commit automatically).
 
 ## How to add a new plugin
 

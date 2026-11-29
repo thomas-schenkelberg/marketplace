@@ -6,19 +6,5 @@
     "name": "thomasschenkelberg (Thomas Schenkelberg | https://www.linkedin.com/in/thomas-schenkelberg/)",
     "url": "https://www.linkedin.com/in/thomas-schenkelberg/"
   },
-  "plugins": [
-    {
-      "name": "wrap-up",
-      "description": "[Archived 2026-11-29, no longer maintained - existing installs keep working] Two skills: /wrap-up ends a session - ensures + updates the three mandatory project files (_tracker.md, _prd.md, AGENTS.md; auto-created from inline starters if missing), keeps an existing CLAUDE.md importing AGENTS.md, reviews for memory, then commits + pushes touched repos with those updates. /init-project seeds those three files interactively at project start.",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin.git",
-        "ref": "main"
-      },
-      "category": "productivity",
-      "homepage": "https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin",
-      "license": "MIT",
-      "keywords": ["claude-code", "plugin", "wrap-up", "init-project", "scaffolding", "tracker", "prd", "git", "session", "workflow"]
-    }
-  ]
+  "plugins": []
 }
