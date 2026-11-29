@@ -2,31 +2,17 @@
 
 This repo is the **plugin marketplace** for Claude Code plugins built by Thomas Schenkelberg. Adding it once gives you access to every plugin listed below, plus anything added later.
 
-## Install (two lines, once)
+## Status
 
-Open Claude Code and paste:
-
-```
-/plugin marketplace add thomas-schenkelberg/marketplace
-/plugin install wrap-up@thomas-schenkelberg
-```
-
-From now on, the plugin's commands work in every project.
+There is no actively maintained plugin in this marketplace at the moment. `wrap-up` was archived on 29 November 2026: Claude Code now does most of that housekeeping on its own. Existing installs keep working; it gets no further updates.
 
 ## What's in here
 
-| Plugin | License | What it does |
-|---|---|---|
-| [`wrap-up`](https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin) | MIT | End-of-session housekeeping. `/wrap-up` commits touched repos and keeps each project's tracker / PRD / agent-instructions current. `/init-project` seeds those three files (`_tracker.md`, `_prd.md`, `AGENTS.md`) at project start. |
+| Plugin | License | Status | What it does |
+|---|---|---|---|
+| [`wrap-up`](https://github.com/thomas-schenkelberg/claude-code-wrap-up-plugin) | MIT | Archived | End-of-session housekeeping. `/wrap-up` commits touched repos and keeps each project's tracker / PRD / agent-instructions current. `/init-project` seeds those three files (`_tracker.md`, `_prd.md`, `AGENTS.md`) at project start. |
 
-More plugins land here over time - once you've added the marketplace, new plugins show up in `/plugins` automatically (run `/plugin marketplace update thomas-schenkelberg` to refresh the catalogue).
-
-## Updating
-
-```
-/plugin marketplace update thomas-schenkelberg
-/plugin update wrap-up@thomas-schenkelberg
-```
+To add the marketplace: `/plugin marketplace add thomas-schenkelberg/marketplace`. New plugins, when there are any, show up in `/plugins` after `/plugin marketplace update thomas-schenkelberg`.
 
 ## Removing
 
@@ -34,18 +20,6 @@ More plugins land here over time - once you've added the marketplace, new plugin
 /plugin uninstall wrap-up@thomas-schenkelberg
 /plugin marketplace remove thomas-schenkelberg
 ```
-
-## Migrating from the old install path
-
-If you previously installed via `thomas-schenkelberg/claude-code-wrap-up-plugin` directly, switch to this marketplace once:
-
-```
-/plugin marketplace remove thomas-schenkelberg
-/plugin marketplace add thomas-schenkelberg/marketplace
-/plugin install wrap-up@thomas-schenkelberg
-```
-
-After that, updates work as usual.
 
 ## Author
 

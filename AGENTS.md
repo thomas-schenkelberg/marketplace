@@ -6,7 +6,7 @@
 
 ## What this project is
 
-The **Claude Code plugin marketplace** for everything Thomas publishes. Installing this marketplace once gives a user access to every plugin in the catalog (currently just `wrap-up`; more land here over time). The marketplace `name` field is `thomas-schenkelberg`, so the install command reads `/plugin install <plugin>@thomas-schenkelberg`.
+The **Claude Code plugin marketplace** for everything Thomas publishes. Installing this marketplace once gives a user access to every plugin in the catalog (currently just `wrap-up`, archived 2026-11-29 and kept listed so existing installs do not break; more land here over time). The marketplace `name` field is `thomas-schenkelberg`, so the install command reads `/plugin install <plugin>@thomas-schenkelberg`.
 
 This repo is a manifest, not code. There is no runtime, no build step, no tests beyond a `jq` parse of the JSON.
 
